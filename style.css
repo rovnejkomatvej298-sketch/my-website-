@@ -1,0 +1,242 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 1000px;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+}
+
+header {
+    background: linear-gradient(to right, #4b6cb7, #182848);
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 30px;
+    gap: 30px;
+}
+
+.content-card {
+    flex: 1;
+    min-width: 300px;
+    background-color: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.illustration {
+    font-size: 5rem;
+    color: #4b6cb7;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.content-card h2 {
+    color: #182848;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.content-card p {
+    line-height: 1.6;
+    margin-bottom: 25px;
+    color: #555;
+}
+
+.features {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.feature {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #4b6cb7;
+    font-weight: 500;
+}
+
+.feature i {
+    font-size: 1.2rem;
+}
+
+.fact-list {
+    margin-top: 25px;
+}
+
+.fact {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: #f8f9ff;
+    border-radius: 10px;
+    border-left: 4px solid #4b6cb7;
+}
+
+.fact i {
+    color: #ffc107;
+    font-size: 1.5rem;
+    margin-top: 5px;
+}
+
+.fact h3 {
+    color: #182848;
+    margin-bottom: 5px;
+    font-size: 1.2rem;
+}
+
+.fact p {
+    color: #666;
+    margin-bottom: 0;
+}
+
+.navigation {
+    flex: 1;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.current-page {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #eef2ff;
+    padding: 15px 20px;
+    border-radius: 10px;
+    color: #4b6cb7;
+    font-weight: 500;
+    border-left: 5px solid #4b6cb7;
+}
+
+.current-page i {
+    font-size: 1.2rem;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn {
+    flex: 1;
+    min-width: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 18px 25px;
+    background-color: #4b6cb7;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+}
+
+.btn:hover {
+    background-color: #182848;
+    transform: translateY(-3px);
+    box-shadow: 0 7px 15px rgba(0, 0, 0, 0.1);
+}
+
+.btn.current {
+    background-color: #182848;
+    cursor: default;
+    transform: none;
+    box-shadow: none;
+}
+
+.instructions {
+    background-color: #f8f9ff;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 5px solid #ffc107;
+}
+
+.instructions h3 {
+    color: #182848;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.instructions p {
+    line-height: 1.6;
+    color: #555;
+}
+
+footer {
+    background-color: #f8f9ff;
+    padding: 20px;
+    text-align: center;
+    color: #666;
+    border-top: 1px solid #eaeaea;
+    margin-top: 20px;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .btn {
+        min-width: 100%;
+    }
+    
+    main {
+        flex-direction: column;
+    }
+}
